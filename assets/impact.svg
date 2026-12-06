@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="t">
-  <title id="t">5+ years building production software. 3 industries. Hundreds of RFQ pages per tender read by AI. 40 screens in one HR and payroll suite.</title>
+  <title id="t">5+ years building production software. 3 industries. Hundreds of RFQ pages per tender read by AI. 10+ software systems built: ERP, HRM, CRM, DMS and AI tools.</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0E1A2B"/>
@@ -54,8 +54,8 @@
     <text class="sub" x="625" y="148">read by AI, not people</text>
   </g>
   <g class="col c4" text-anchor="middle">
-    <text class="num" x="875" y="92">40</text>
-    <text class="lbl" x="875" y="126">Screens in one suite</text>
-    <text class="sub" x="875" y="148">HR &amp; payroll, 10 modules</text>
+    <text x="875" y="92"><tspan class="num">10</tspan><tspan class="unit" dx="2">+</tspan></text>
+    <text class="lbl" x="875" y="126">Software systems built</text>
+    <text class="sub" x="875" y="148">ERP · HRM · CRM · DMS · AI tools</text>
   </g>
 </svg>
