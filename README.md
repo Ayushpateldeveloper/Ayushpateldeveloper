@@ -18,7 +18,7 @@
 <br>
 
 <p align="center">
-  <img src="assets/impact.svg" alt="5+ years in production. 3 industries. Hundreds of RFQ pages per tender read by AI. 30+ software systems built: ERP, HRM, CRM, DMS and AI tools." width="100%">
+  <img src="assets/impact-stats.svg" alt="5+ years in production. 3 industries. Hundreds of RFQ pages per tender read by AI. 30+ software systems built: ERP, HRM, CRM, DMS and AI tools." width="100%">
 </p>
 
 <br>
