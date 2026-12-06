@@ -141,38 +141,123 @@ flowchart LR
 
 <br>
 
-## 🛠️ Stack
+## 🛠️ Engineering toolkit
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <br><img src="https://skillicons.dev/icons?i=php,py,java,cs,rust,cpp,nodejs,express&perline=4&theme=dark" alt="PHP, Python, Java, C#, Rust, C++, Node.js, Express" height="96"><br>
+      <h4>⚙️ Backend &amp; APIs</h4>
+      <sub>PHP 8 · Python · Java · C# · Rust · C++<br>Node.js · Express · REST</sub><br><br>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br><img src="https://skillicons.dev/icons?i=js,ts,react,redux,tailwind,bootstrap,sass,html&perline=4&theme=dark" alt="JavaScript, TypeScript, React, Redux, Tailwind, Bootstrap, Sass, HTML" height="96"><br>
+      <h4>🎨 Frontend &amp; design systems</h4>
+      <sub>JavaScript · TypeScript · React · Redux<br>Tailwind · Bootstrap · Sass · accessible UI</sub><br><br>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br><img src="https://skillicons.dev/icons?i=dotnet,visualstudio,flutter,androidstudio&perline=4&theme=dark" alt=".NET, Visual Studio, Flutter, Android Studio" height="46"><br>
+      <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,linux&perline=4&theme=dark" alt="MySQL, MongoDB, Firebase, Linux" height="46"><br>
+      <h4>🖥️ Desktop, mobile &amp; data</h4>
+      <sub>C# / .NET Windows apps · Flutter · Android<br>MySQL · SQL Server · MongoDB</sub><br><br>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <br>
+      <img src="https://img.shields.io/badge/RAG-0E1A2B?style=for-the-badge&logo=databricks&logoColor=E2C48A" alt="RAG">
+      <img src="https://img.shields.io/badge/LLM%20agents-0E1A2B?style=for-the-badge&logo=openai&logoColor=E2C48A" alt="LLM agents"><br>
+      <img src="https://img.shields.io/badge/Document%20AI-0E1A2B?style=for-the-badge&logo=googledocs&logoColor=E2C48A" alt="Document AI">
+      <img src="https://img.shields.io/badge/Claude%20Code-0E1A2B?style=for-the-badge&logo=anthropic&logoColor=E2C48A" alt="Claude Code"><br>
+      <h4>🤖 AI &amp; automation</h4>
+      <sub>RAG over company data · document reading<br>mail and WhatsApp bots · multi-agent coding</sub><br><br>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br>
+      <img src="https://img.shields.io/badge/AutoCAD-0E1A2B?style=for-the-badge&logo=autodesk&logoColor=E2C48A" alt="AutoCAD">
+      <img src="https://img.shields.io/badge/Revit-0E1A2B?style=for-the-badge&logo=autodesk&logoColor=E2C48A" alt="Revit"><br>
+      <img src="https://skillicons.dev/icons?i=figma,blender,ps&theme=dark" alt="Figma, Blender, Photoshop" height="40"><br>
+      <h4>📐 CAD &amp; visual</h4>
+      <sub>AutoCAD and Revit automation · drawing QA<br>Figma · Blender · Photoshop</sub><br><br>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br><img src="https://skillicons.dev/icons?i=docker,aws,gcp,git,github,postman,vscode,windows&perline=4&theme=dark" alt="Docker, AWS, Google Cloud, Git, GitHub, Postman, VS Code, Windows" height="96"><br>
+      <h4>☁️ Cloud &amp; delivery</h4>
+      <sub>Docker · AWS · Google Cloud · Firebase<br>Git · GitHub · Postman</sub><br><br>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,js,ts,py,cs,java,rust,cpp,dart,html,css,sass&perline=12" alt="PHP, JavaScript, TypeScript, Python, C#, Java, Rust, C++, Dart, HTML, CSS, Sass"><br>
-  <img src="https://skillicons.dev/icons?i=flutter,react,nodejs,express,tailwind,bootstrap,redux,mysql,mongodb,docker,aws,firebase&perline=12" alt="Flutter, React, Node.js, Express, Tailwind, Bootstrap, Redux, MySQL, MongoDB, Docker, AWS, Firebase"><br>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,androidstudio,vscode,blender,ps,linux&perline=12" alt="Git, GitHub, Postman, Figma, Android Studio, VS Code, Blender, Photoshop, Linux">
+  <img src="https://img.shields.io/badge/Domain-Manufacturing%20ERP-B8893B?style=flat-square&labelColor=0E1A2B" alt="Manufacturing ERP">
+  <img src="https://img.shields.io/badge/Domain-Indian%20payroll%20(PF%20·%20ESI%20·%20gratuity)-B8893B?style=flat-square&labelColor=0E1A2B" alt="Indian payroll compliance">
+  <img src="https://img.shields.io/badge/Domain-BOQ%20%26%20tendering-B8893B?style=flat-square&labelColor=0E1A2B" alt="BOQ and tendering">
+  <img src="https://img.shields.io/badge/Domain-Construction%20billing-B8893B?style=flat-square&labelColor=0E1A2B" alt="Construction billing">
+  <img src="https://img.shields.io/badge/Speaks-English%20·%20Hindi%20·%20Gujarati-B8893B?style=flat-square&labelColor=0E1A2B" alt="English, Hindi, Gujarati">
 </p>
 
-| Area | Technologies |
-|---|---|
-| **Backend** | PHP 8 · Python · Java · C# · Rust · C++ · Node.js · Express |
-| **Frontend** | JavaScript · TypeScript · React · Redux · Tailwind CSS · Bootstrap · Sass |
-| **Desktop &amp; mobile** | C# / .NET Windows apps · Flutter (Dart) · Android |
-| **Data** | SQL · MySQL · SQL Server · MongoDB |
-| **AI &amp; automation** | RAG systems · document AI · LLM classifiers · WhatsApp and mail bots · Claude Code, multi-agent coding |
-| **CAD** | AutoCAD and Revit automation |
-| **Cloud** | Docker · AWS · Firebase · Google Cloud · Git |
-| **Domain** | Manufacturing ERP · Indian payroll compliance · BOQ and tendering · construction billing |
-| **Spoken** | English · Hindi · Gujarati |
+<br>
+
+## 📈 GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayushpateldeveloper/Ayushpateldeveloper/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/Ayushpateldeveloper/Ayushpateldeveloper/output/snake.svg" alt="Contribution graph being painted by a snake" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ayushpateldeveloper&theme=github_dark" alt="Contribution details" width="100%">
+</p>
+
+<table align="center">
+  <tr>
+    <td width="50%" align="center"><img src="https://streak-stats.demolab.com?user=Ayushpateldeveloper&background=0E1A2B&ring=B8893B&fire=E2C48A&currStreakLabel=E2C48A&sideNums=FFFFFF&sideLabels=C3CCD8&dates=8B97A8&currStreakNum=FFFFFF&stroke=1F2D42&border=B8893B&border_radius=12" alt="Contribution streak" width="100%"></td>
+    <td width="50%" align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ayushpateldeveloper&theme=github_dark" alt="Top languages by commit" width="100%"></td>
+  </tr>
+</table>
 
 <br>
 
 ## 📂 Public repositories
 
-| Project | What it is |
-|---|---|
-| [auto_mail](https://github.com/Ayushpateldeveloper/auto_mail) | Automatic email sending, built in PHP |
-| [whatsapp_marketing](https://github.com/Ayushpateldeveloper/whatsapp_marketing) | WhatsApp marketing automation, built in PHP |
-| [Php-Admin-Dashboard](https://github.com/Ayushpateldeveloper/Php-Admin-Dashboard) | Admin dashboard in PHP |
-| [Mini-Projects-AyuPatel](https://github.com/Ayushpateldeveloper/Mini-Projects-AyuPatel) | Small projects in HTML, CSS, JavaScript and Sass |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📧 <a href="https://github.com/Ayushpateldeveloper/auto_mail">auto_mail</a></h4>
+      <sub>Automatic email sending, built in PHP.</sub><br><br>
+      <img src="https://img.shields.io/github/languages/top/Ayushpateldeveloper/auto_mail?style=flat-square&color=0E1A2B" alt="Top language">
+      <img src="https://img.shields.io/github/last-commit/Ayushpateldeveloper/auto_mail?style=flat-square&color=B8893B" alt="Last commit">
+      <img src="https://img.shields.io/github/stars/Ayushpateldeveloper/auto_mail?style=flat-square&color=0E1A2B" alt="Stars">
+    </td>
+    <td width="50%" valign="top">
+      <h4>💬 <a href="https://github.com/Ayushpateldeveloper/whatsapp_marketing">whatsapp_marketing</a></h4>
+      <sub>WhatsApp marketing automation, built in PHP.</sub><br><br>
+      <img src="https://img.shields.io/github/languages/top/Ayushpateldeveloper/whatsapp_marketing?style=flat-square&color=0E1A2B" alt="Top language">
+      <img src="https://img.shields.io/github/last-commit/Ayushpateldeveloper/whatsapp_marketing?style=flat-square&color=B8893B" alt="Last commit">
+      <img src="https://img.shields.io/github/stars/Ayushpateldeveloper/whatsapp_marketing?style=flat-square&color=0E1A2B" alt="Stars">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📊 <a href="https://github.com/Ayushpateldeveloper/Php-Admin-Dashboard">Php-Admin-Dashboard</a></h4>
+      <sub>Admin dashboard in PHP.</sub><br><br>
+      <img src="https://img.shields.io/github/languages/top/Ayushpateldeveloper/Php-Admin-Dashboard?style=flat-square&color=0E1A2B" alt="Top language">
+      <img src="https://img.shields.io/github/last-commit/Ayushpateldeveloper/Php-Admin-Dashboard?style=flat-square&color=B8893B" alt="Last commit">
+      <img src="https://img.shields.io/github/stars/Ayushpateldeveloper/Php-Admin-Dashboard?style=flat-square&color=0E1A2B" alt="Stars">
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧩 <a href="https://github.com/Ayushpateldeveloper/Mini-Projects-AyuPatel">Mini-Projects-AyuPatel</a></h4>
+      <sub>Small projects in HTML, CSS, JavaScript and Sass.</sub><br><br>
+      <img src="https://img.shields.io/github/languages/top/Ayushpateldeveloper/Mini-Projects-AyuPatel?style=flat-square&color=0E1A2B" alt="Top language">
+      <img src="https://img.shields.io/github/last-commit/Ayushpateldeveloper/Mini-Projects-AyuPatel?style=flat-square&color=B8893B" alt="Last commit">
+      <img src="https://img.shields.io/github/stars/Ayushpateldeveloper/Mini-Projects-AyuPatel?style=flat-square&color=0E1A2B" alt="Stars">
+    </td>
+  </tr>
+</table>
 
-<sub>The systems above were built for employers and clients, so their code lives in private repositories.</sub>
+<sub>The systems in the case studies were built for employers and clients, so their code lives in private repositories.</sub>
 
 <br>
 
