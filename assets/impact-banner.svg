@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="t">
-  <title id="t">5+ years building production software. 3 industries. Hundreds of RFQ pages per tender read by AI. 30+ software systems built: ERP, HRM, CRM, DMS and AI tools.</title>
+  <title id="t">5+ years building production software. 8+ AI automations live. 10+ programming languages. 30+ software systems built: ERP, HRM, CRM, DMS and AI tools.</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0E1A2B"/>
@@ -44,14 +44,14 @@
     <text class="sub" x="125" y="148">shipping real business systems</text>
   </g>
   <g class="col c2" text-anchor="middle">
-    <text class="num" x="375" y="92">3</text>
-    <text class="lbl" x="375" y="126">Industries</text>
-    <text class="sub" x="375" y="148">manufacturing · AEC · services</text>
+    <text x="375" y="92"><tspan class="num">8</tspan><tspan class="unit" dx="2">+</tspan></text>
+    <text class="lbl" x="375" y="126">AI automations live</text>
+    <text class="sub" x="375" y="148">RAG · document AI · smart bots</text>
   </g>
   <g class="col c3" text-anchor="middle">
-    <text x="625" y="92"><tspan class="num">100</tspan><tspan class="unit" dx="2">s</tspan></text>
-    <text class="lbl" x="625" y="126">RFQ pages per tender</text>
-    <text class="sub" x="625" y="148">read by AI, not people</text>
+    <text x="625" y="92"><tspan class="num">10</tspan><tspan class="unit" dx="2">+</tspan></text>
+    <text class="lbl" x="625" y="126">Programming languages</text>
+    <text class="sub" x="625" y="148">PHP · Python · C# · Java · Rust</text>
   </g>
   <g class="col c4" text-anchor="middle">
     <text x="875" y="92"><tspan class="num">30</tspan><tspan class="unit" dx="2">+</tspan></text>
