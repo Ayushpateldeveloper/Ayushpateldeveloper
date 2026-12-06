@@ -17,16 +17,11 @@
 
 <br>
 
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><h1>5+</h1><sub>years building<br>production software</sub></td>
-    <td align="center" width="25%"><h1>3</h1><sub>industries: manufacturing,<br>construction, services</sub></td>
-    <td align="center" width="25%"><h1>100s</h1><sub>of RFQ pages per tender<br>read by AI, not people</sub></td>
-    <td align="center" width="25%"><h1>40</h1><sub>working screens in one<br>HR &amp; payroll suite</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/impact.svg" alt="5+ years in production. 3 industries. Hundreds of RFQ pages per tender read by AI. 40 screens in one HR and payroll suite." width="100%">
+</p>
 
----
+<br>
 
 ## ⚡ Flagship system: from customer RFQ to BOQ
 

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="t">
+  <title id="t">5+ years building production software. 3 industries. Hundreds of RFQ pages per tender read by AI. 40 screens in one HR and payroll suite.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E1A2B"/>
+      <stop offset="1" stop-color="#16263D"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0D49A"/>
+      <stop offset="1" stop-color="#B8893B"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B8893B" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#E2C48A"/>
+      <stop offset="1" stop-color="#B8893B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="div" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B8893B" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#B8893B" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#B8893B" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity=".05"/>
+    </pattern>
+  </defs>
+  <style>
+    .num  { font: 700 52px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: url(#gold); }
+    .unit { font: 700 30px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #E2C48A; }
+    .lbl  { font: 600 15px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #FFFFFF; }
+    .sub  { font: 400 13px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #9AA7B8; }
+  </style>
+
+  <rect x="1" y="1" width="998" height="188" rx="16" fill="url(#bg)" stroke="#B8893B" stroke-opacity=".45"/>
+  <rect x="1" y="1" width="998" height="188" rx="16" fill="url(#grid)"/>
+  <rect class="bar" x="120" y="1" width="760" height="2" fill="url(#edge)"/>
+
+  <rect x="250" y="35" width="1" height="120" fill="url(#div)"/>
+  <rect x="500" y="35" width="1" height="120" fill="url(#div)"/>
+  <rect x="750" y="35" width="1" height="120" fill="url(#div)"/>
+
+  <g class="col c1" text-anchor="middle">
+    <text x="125" y="92"><tspan class="num">5</tspan><tspan class="unit" dx="2">+</tspan></text>
+    <text class="lbl" x="125" y="126">Years in production</text>
+    <text class="sub" x="125" y="148">shipping real business systems</text>
+  </g>
+  <g class="col c2" text-anchor="middle">
+    <text class="num" x="375" y="92">3</text>
+    <text class="lbl" x="375" y="126">Industries</text>
+    <text class="sub" x="375" y="148">manufacturing · AEC · services</text>
+  </g>
+  <g class="col c3" text-anchor="middle">
+    <text x="625" y="92"><tspan class="num">100</tspan><tspan class="unit" dx="2">s</tspan></text>
+    <text class="lbl" x="625" y="126">RFQ pages per tender</text>
+    <text class="sub" x="625" y="148">read by AI, not people</text>
+  </g>
+  <g class="col c4" text-anchor="middle">
+    <text class="num" x="875" y="92">40</text>
+    <text class="lbl" x="875" y="126">Screens in one suite</text>
+    <text class="sub" x="875" y="148">HR &amp; payroll, 10 modules</text>
+  </g>
+</svg>
